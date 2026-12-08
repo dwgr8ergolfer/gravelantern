@@ -7,6 +7,38 @@ permalink: /patch-notes/
 
 What changed in each version, newest first.
 
+## v0.1.8
+### Changes
+- Wolf packs, deer herds, bandit and guard patrols and camps now come in different sizes, so no two groups look alike. A pack might be a lone wolf or five of them. Groups still grow when more of you are near.
+- The game can now run faster than 60 frames a second. The frame rate limit starts at your monitor's own refresh rate, and Settings offers 30, 60, 120, 144, 165, 240 or Unlimited, with vertical sync on or off.
+- Nails are here. Hammer them out of scrap iron at any forge, five from each piece. Mending the empty houses in Greywatch and raising the palisade now need nails as well as pine.
+- Some crafted items, like gem staffs and heartwood weapons, are now worth more than what goes into them. Bounties pay a little less, the Hollowed wardens drop less gold, and the gravedigger's quest now pays gold.
+- Resistances are simpler. There is now one resistance for each kind of harm, Slash, Pierce, Blunt, Fire, Frost, Lightning, Nature and Dark, each a plain number. Fire resistance makes fire hits hurt less and also makes you slower to catch fire, and the same goes for each of the others with bleeding, sundering, concussion, frostbite, shock, rot and corruption. Hover over a resistance on your character panel to see exactly what it does for you.
+- Armour is rebalanced around the new resistances. Robes ward against fire, frost, lightning and dark magic. Hunting leathers stand up to arrows, the cold and the wilds. Hide and padded watch gear soak thrusts and heavy blows and keep rot at bay. Mail and plate turn blades and blows best. Better sets of each kind resist more.
+- Weapons are rebalanced. A sword held alone now hits a little harder than one paired with a shield, twinblades deal the most damage of any light combo, spears thrust harder, and the greatsword's heavy blow is a touch lighter so it no longer outshines everything else. Copper and bronze still hit harder than scrap, but how hard a weapon staggers now depends on the kind of weapon, not its metal. The pine longbow's arrows hit harder to make up for its slower draw.
+- Defense reads more clearly. Your character panel shows your physical defense on one line and how much damage it takes off each blow on the next, and the same for magic.
+- Each crafting station now lists only what can be made there, and gear you can craft shows its stats and how it compares with what you wear before you make it.
+- Gathering sounds now land right as your axe, pick or knife strikes.
+- Many more herbs grow across Pinewood, each where it would naturally grow. Greyleaf turns up in small patches everywhere, Bloodcap in the shade of the southern woods, Frostmoss in the cold northern hills and more.
+- Fleeing deer now run in natural curves rather than a perfect zig zag.
+- Foes and beasts now fall limp partway through their death, so every body drops naturally where the blow lands. Bosses still play out their whole death. Bodies settle after a few seconds and stay where they fell for looting and skinning.
+- Bandits fight like the ragtag outlaws they are. Cutthroats, archers and brutes now use only plain swings, cuts and shots, with no spins or flourishes. Their chiefs still fight like trained soldiers.
+- Small trees, saplings and bushes now draw much further out and fade in gently, so they no longer pop into view a few steps ahead. Grass also reaches half again as far on High and Epic, so you no longer see where it ends.
+### Fixes
+- When only your health grows, only the health bar stretches. The stamina and Focus bars stay as they are.
+- The tips at the right of the screen are wide enough to read comfortably again.
+- The lock on mark sits on a rat's body instead of floating above it.
+- The Hollowed woodcutters and Hollowed guards hold their axes and swords properly in their fists instead of at the wrist.
+- Thornwardens leap only once their feet leave the ground, so they no longer glide through the air, and they sound like the old tree spirits they are instead of small creatures.
+- In the crypt where you wake, a carpet and a stone tomb lid no longer float above the floor.
+- At Rook's camp the log pile now rests between the drying frame's crossbars instead of passing through them.
+- In Greywatch a garden fence no longer crosses through a yard fence, and the elder's yard fence no longer sits half buried in the ground.
+- The hand cart at the pilgrims' camp stands on its wheels, a large rock in the northern hills no longer hangs out over the slope, and a bare patch of earth nearby has grass growing on it.
+- The lumpy ramp up to Greywatch's east side is smoothed out.
+- Brannoc's forge has one whole roof over it instead of two halves that seemed to float.
+- Barrels and crates in Greywatch no longer pass through each other, the forge's axe rests on its workbench, and fences around the village sit on the ground instead of floating or sinking.
+- The potion you drink sits upright in your hand.
+
 ## v0.1.7, bounties, beds and gem staffs
 ### Changes
 - Brannoc's forge in Greywatch is rebuilt. A stone hearth with bellows, an anvil with its tongs and hammer, a quench barrel, a coal pile and a workbench of tools sit under a roof that now rests on its posts. Bars are now made at the big smelter at the back, its own station beside the forge, and once the village relights the forge it roars. The tanning rack beside it is a proper drying rack hung with hides.

@@ -8,85 +8,102 @@ permalink: /patch-notes/
 What changed in each version, newest first.
 
 ## v0.1.9
-### Changes
-- Armour no longer has general defense or magic defense. Each piece now lists one resistance for each kind of harm, Slash, Pierce, Blunt, Fire, Frost, Lightning, Nature, Dark, Light and Arcane, and its old defense now counts toward each of them, so it protects you just as well as before.
-- No more percentages on gear. Light armour gives a few extra stamina each second, heavy armour costs a few, medium and heavy armour make each roll cost a few more stamina, and they keep a point or two of Hollowing off each hit (a hit always gives at least 1). Hunting gear raises bow draw speed by plain points.
-- Every stat is spelled out in full on tooltips, with one stat on each line, and your character panel shows your real stamina cost per roll and stamina per second. Shields, staves and the Bestiary now say things like 60 of every 100 instead of using a percent sign.
-- Gaining maximum health now gives you that health right away instead of leaving a gap in the bar, and losing it takes the same amount back, so swapping gear never heals you.
-- Quests now pay only in gold, and more of it. Soulthread comes only from defeating foes, and waking a shrine no longer grants any.
-- Executions play more slowly so you can enjoy every blow.
-- Copper weapons stagger a little harder than scrap ones, and bronze a little harder again.
-- Smelting a bar at the smelter now burns two pine as fuel.
-- Deer run at a pace that suits their stride.
-- Frostmoss is now called Frost Lily, and Emberthistle is now called Ember Shroom.
-- Grass now reaches farther into the distance, so you no longer see it grow in as you walk.
-- After you finish a quest for someone, you can ask if there is more you can do and hear their next task straight away.
-- The guards at Rook's camp now walk a round of the camp instead of standing in place.
-- Wolf packs, deer herds, bandit and guard patrols and camps now come in different sizes, so no two groups look alike. A pack might be a lone wolf or five of them. Groups still grow when more of you are near.
-- The game can now run faster than 60 frames a second. The frame rate limit starts at your monitor's own refresh rate, and Settings offers 30, 60, 120, 144, 165, 240 or Unlimited, with vertical sync on or off.
+This update brings together everything from v0.1.7, v0.1.8 and v0.1.9.
+
+### New
 - Nails are here. Hammer them out of scrap iron at any forge, five from each piece. Mending the empty houses in Greywatch and raising the palisade now need nails as well as pine.
-- Some crafted items, like gem staffs and heartwood weapons, are now worth more than what goes into them. Bounties pay a little less, the Hollowed wardens drop less gold, and the gravedigger's quest now pays gold.
-- Resistances are simpler. There is now one resistance for each kind of harm, each a plain number. Fire resistance makes fire hits hurt less and also makes you slower to catch fire, and the same goes for each of the others with bleeding, sundering, concussion, frostbite, shock, rot and corruption. Hover over a resistance on your character panel to see exactly what it does for you.
-- Armour is rebalanced around the new resistances. Robes ward against fire, frost, lightning and dark magic. Hunting leathers stand up to arrows, the cold and the wilds. Hide and padded watch gear soak thrusts and heavy blows and keep rot at bay. Mail and plate turn blades and blows best. Better sets of each kind resist more.
-- Weapons are rebalanced. A sword held alone now hits a little harder than one paired with a shield, twinblades deal the most damage of any light combo, spears thrust harder, and the greatsword's heavy blow is a touch lighter so it no longer outshines everything else. Copper and bronze still hit harder than scrap. The pine longbow's arrows hit harder to make up for its slower draw.
-- Each crafting station now lists only what can be made there, and gear you can craft shows its stats and how it compares with what you wear before you make it.
-- Gathering sounds now land right as your axe, pick or knife strikes.
-- Many more herbs grow across Pinewood, each where it would naturally grow. Greyleaf turns up in small patches everywhere, Bloodcap in the shade of the southern woods, Frost Lily in the cold northern hills and more.
-- Fleeing deer now run in natural curves rather than a perfect zig zag.
-- Foes and beasts now fall limp partway through their death, so every body, wolves and deer included, drops naturally where the blow lands. Bosses still play out their whole death. Bodies settle after a few seconds and stay where they fell for looting and skinning.
-- Bandits fight like the ragtag outlaws they are. Cutthroats, archers and brutes now use only plain swings, cuts and shots, with no spins or flourishes. Their chiefs still fight like trained soldiers.
-- Small trees, saplings and bushes now draw much further out and fade in gently, so they no longer pop into view a few steps ahead.
-- Brannoc's forge in Greywatch is rebuilt. A stone hearth with bellows, an anvil with its tongs and hammer, a quench barrel, a coal pile and a workbench of tools sit under a roof that now rests on its posts. Bars are now made at the big smelter at the back, its own station beside the forge, and once the village relights the forge it roars. The tanning rack beside it is a proper drying rack hung with hides.
-- Greywatch has a cooking fire of its own on the green by the west gate, with a stew pot, benches and a crate of food, so you can cook without the walk to Rook's camp.
-- Titles are gone. Your Paths are all there is. Putting 4 ranks into each of two Paths, in either order, opens the new Path they share, and every pair of Paths has one. A shared Path takes points like any other, and each rank gives half of what each of its two Paths gives and hits a little harder with both their weapons. Their own abilities come in a later update.
-- Reaching rank 20 in a Path masters it, with the passive and signature move that rank used to bring.
-- Reworking your Path points at an Elysia shrine is now free, so try a second Path whenever you like. Rework asks you to confirm first.
-- Every number you see is a whole number. Armour, weapon damage, potions, food and your Path gifts were rounded, and armour sets still add up to what they gave before. Sensitivity and brightness in the settings read as whole numbers too.
-- The little row of marks on each Path card is gone. The rank count at the top shows how far along you are.
-- When your health, stamina or Focus grows, its bar stretches out to its new length with a warm glow, so you see the gain right where it shows.
-- The privacy policy explains the new sender code that comes with feedback you send. It is made from your Steam account so misuse of the Feedback box can be stopped, and your Steam ID itself is still never sent.
-- Bosses and camp leaders grow to meet a group. Each extra heir in the fight gives them more health and makes them harder to stagger, though they never hit any harder. Someone who joins partway through makes them grow too, but leaving never makes them weaker. Against three or more heirs they turn on whoever threatens them more readily and reach for their sweeping attacks more often.
-- Hover over any stat on your character panel to see what it means and what its number does.
-- Smoother play. Enemies are ready before you reach their camps, so the hitch when a pack appears near the old waystation and the woodcutters' camp is gone. On High, only the few torches and fires nearest you cast shadows, and distant enemies animate a touch less often where you could never tell.
-- A much smaller download. Textures are packed far more tightly and no larger than the screen can show.
 - The notice board in Greywatch's market square posts bounties. Three go up each dawn, for wolves, deer, the Hollowed, bandits, pine or copper. Take one up and everyone in your world shares the work and the gold, and with more of you the village asks for more. Each can be done once a day.
 - Rook has a new task for you after the woodcutters' camp. Something is wrong in the Thornwardens' southern grove, and the wardens cannot put it right alone.
 - Staves are now made blank, and a gem wakes them. Set a gem in a blank staff at an alchemy table to make it a staff of that gem's element. Rough Garnet gives fire, Rough Sapphire frost, Rough Clear Quartz light, and the new Rough Amethyst and Rough Emerald give lightning and nature. Set a new gem in a staff to change its element, though the old gem is lost. All five gems are equally common in ore veins and pots, and Corvin sells them too. The staff you take from the crypt is woken just as before.
 - Every cottage in Greywatch has a straw bed. Once you own the cottage you can sleep there at night, and the night passes faster the more of your group is asleep. You wake at dawn, or when something attacks you.
-- Every Path ability's icon now shows the weapon it is used with. Ruin shows a greatsword rather than a hammer.
-- Bandits fight like the outlaws they are, not trained soldiers. Cutthroats no longer whirl their blades in a spinning flurry, and they string two cuts together at most. They are sloppier too, and stumble more often.
-- The Hollowed camps are grimmer. Towers of skulls mark the way in, bone stakes line the path, and the vampire who rules each camp keeps a ring of candles round its heap of skulls. The caged dead are still in their cages. Crows gather overhead, the birds fall silent, and a low dread hangs over the place. The Hollowed raise nothing of their own, so the old tents and the broken cart are gone, and only cages and heaps of bones stand where they were.
-- The crypt where you wake is bigger, with a chamber for each first lesson. Find your lantern and look over your tomb, then open the chest, then dress and choose your weapon. Each door opens once the lesson behind it is done, for everyone in your group. A soft light shows where to go next, and a short hint card shows your own key for each step. The chambers look the part now. The shrouded dead rest on stone biers where you wake, the burial linens are kept beside a shrouding table, and stone figures keep their vigil over the weapon slab, among banners, pillars, urns and candles burnt low.
+- Greywatch has a cooking fire of its own on the green by the west gate, with a stew pot, benches and a crate of food, so you can cook without the walk to Rook's camp.
+- Titles are gone. Your Paths are all there is. Putting 4 ranks into each of two Paths, in either order, opens the new Path they share, and every pair of Paths has one. A shared Path takes points like any other, and each rank gives half of what each of its two Paths gives and hits a little harder with both their weapons. Their own abilities come in a later update.
+- Reaching rank 20 in a Path masters it, with the passive and signature move that rank used to bring.
+- The game can now run faster than 60 frames a second. The frame rate limit starts at your monitor's own refresh rate, and Settings offers 30, 60, 120, 144, 165, 240 or Unlimited, with vertical sync on or off.
+- After you finish a quest for someone, you can ask if there is more you can do and hear their next task straight away.
 - Two more groves of Thornwardens have taken root in the woods, one of them in the southwest. Every grove is marked on your map once you find it.
-- Thornwardens stand half again as tall, and the Elder towers over you. Their claws and slams reach as far as their longer limbs do, and they lumber rather than scurry. They move like the old giants they are now, upright and heavy. They rake with each arm, bring both fists down in a slam, stamp the thorns up, tear the ground open to send their roots at you, hurl thorns from afar and leap in to crush you.
-- Enemies no longer walk home in the middle of a fight. While their friends nearby are still fighting, they stay and join in, and they only head back once the whole group has calmed down.
-- When only one thing lies on the ground, the prompt now names it.
-- The fast travel box on the map asks only where you are going, with Travel and Stay. The line under it is gone.
-- Your arrow on the map stands on its own, without the round token behind it.
-- Putting a staff, bow or greatsword on your back, or taking it off, is much quieter.
-- Herbs are much easier to find. Each one is a small clump of flowers in its own colours, white Greyleaf, blue starred Frost Lily, purple Wolfsbane, yellow Ember Shroom and a blue star for the rare Elysia's Tear, Bloodcap in fuller clumps, and Ashroot, now called Ashflower, as a tall clump of red poppies. Every herb's icon shows its new look.
-- A chest you have opened shows it. Its lid lifts as you open it and is left a little ajar for you, while it stays shut for anyone in your group who has not opened it yet.
-- Your arrow on the map points the way you are facing. It pointed the opposite way before.
-- The Bestiary lists deer, the Hollowed farmhands and bandits, every kind of bandit and their two chiefs, and the Thornwardens with their elder. Each shows once you have slain one.
-- Tips that pop up while you play are wider, so long ones no longer stack into a tall narrow column.
-- Much less floats in Pinewood. The elder's house in Greywatch sits down on its earthen floor, so its furniture no longer hangs in the air, and the woodpiles, buckets, benches and sacks round the village houses rest on the ground. Floating rocks north of Greywatch and trees and saplings on the hills are set down too.
-- The spears at the gate's guard post rest in their weapon stand instead of standing up behind it on their own.
-- The lone hut in the graveyard clearing has its whole timber frame, so its roof sits on walls instead of floating high over them.
-- Rot rats are a sickly moss green, so they stand out against the crypt's stone walls instead of blending into them.
-- What the Thornwardens drop is worth crafting now. At the forge their heartwood makes the Heartwood staff, the best nature staff in Pinewood, and the Heartwood Longbow, the hardest hitting bow of wood. At the alchemy table living bark brews the Barkskin Tonic, which toughens your skin for a while, and glowing sap makes the Sap Salve, which draws out rot and keeps it at bay for three minutes. Glowing sap is also the glue in the bronze tipped bow and the finest leathers.
-- Hold the Path gathers all eight Hollowed on the hill path below the gate. Half of them waited much further down the trail, where you could not see them from the marker.
-- The square hole in the hillside below Greywatch, west of the hill path, is filled into a gentle slope.
-- Many more deer herds and wolf packs roam Pinewood, spread through the stretches that felt empty.
-- The weapons you choose from when you wake now lie neatly on a flat stone slab, none hanging off its edges, with the candles standing on its back corners.
-- A boulder that had pushed through the wall of the crypt's first chamber, beside the chest, is gone.
+
+### Combat and foes
+- Executions play more slowly so you can enjoy every blow.
+- Copper weapons stagger a little harder than scrap ones, and bronze a little harder again.
+- Weapons are rebalanced. A sword held alone now hits a little harder than one paired with a shield, twinblades deal the most damage of any light combo, spears thrust harder, and the greatsword's heavy blow is a touch lighter so it no longer outshines everything else. Copper and bronze still hit harder than scrap. The pine longbow's arrows hit harder to make up for its slower draw.
+- Greatswords swing a quarter slower, so every blow feels as heavy as the blade looks. Rolling out of a swing still works as before.
 - Tapping Shift during a swing now always rolls once the swing can give way, even with the slow greatsword. Before, the tap could run out before a heavy swing finished, and the roll never came. A roll also wins over a queued follow up swing.
 - An enemy's health bar drops the moment your blow lands. The pale trail that shows the health just lost fades quickly and no longer reads as health still there. The first blows of a session no longer stutter either.
 - Patrols keep watch as they walk. Step out in front of one and it sees you at once, and the whole patrol turns on you together. Foes also see further ahead of them than around them, so you can still creep up from behind.
 - Every creature and foe now has a weakness and a resistance, from deer and wolves to bandits and the knights who hunt you. Each bandit is weak to what slips past their gear. Slay enough of a kind and the Bestiary shows them.
-- Greatswords swing a quarter slower, so every blow feels as heavy as the blade looks. Rolling out of a swing still works as before.
+- Enemies no longer walk home in the middle of a fight. While their friends nearby are still fighting, they stay and join in, and they only head back once the whole group has calmed down.
+- Bosses and camp leaders grow to meet a group. Each extra heir in the fight gives them more health and makes them harder to stagger, though they never hit any harder. Someone who joins partway through makes them grow too, but leaving never makes them weaker. Against three or more heirs they turn on whoever threatens them more readily and reach for their sweeping attacks more often.
+- Bandits fight like the ragtag outlaws they are. Cutthroats, archers and brutes now use only plain swings, cuts and shots, with no spins or flourishes. Their chiefs still fight like trained soldiers.
+- Bandits fight like the outlaws they are, not trained soldiers. Cutthroats no longer whirl their blades in a spinning flurry, and they string two cuts together at most. They are sloppier too, and stumble more often.
+- Thornwardens stand half again as tall, and the Elder towers over you. Their claws and slams reach as far as their longer limbs do, and they lumber rather than scurry. They move like the old giants they are now, upright and heavy. They rake with each arm, bring both fists down in a slam, stamp the thorns up, tear the ground open to send their roots at you, hurl thorns from afar and leap in to crush you.
+- Foes and beasts now fall limp partway through their death, so every body, wolves and deer included, drops naturally where the blow lands. Bosses still play out their whole death. Bodies settle after a few seconds and stay where they fell for looting and skinning.
+- Fleeing deer now run in natural curves rather than a perfect zig zag.
+- Deer run at a pace that suits their stride.
+- Wolf packs, deer herds, bandit and guard patrols and camps now come in different sizes, so no two groups look alike. A pack might be a lone wolf or five of them. Groups still grow when more of you are near.
+- Many more deer herds and wolf packs roam Pinewood, spread through the stretches that felt empty.
+- Rot rats are a sickly moss green, so they stand out against the crypt's stone walls instead of blending into them.
+- The guards at Rook's camp now walk a round of the camp instead of standing in place.
+
+### Character and gear
+- Armour no longer has general defense or magic defense. Each piece now lists one resistance for each kind of harm, Slash, Pierce, Blunt, Fire, Frost, Lightning, Nature, Dark, Light and Arcane, and its old defense now counts toward each of them, so it protects you just as well as before.
+- No more percentages on gear. Light armour gives a few extra stamina each second, heavy armour costs a few, medium and heavy armour make each roll cost a few more stamina, and they keep a point or two of Hollowing off each hit (a hit always gives at least 1). Hunting gear raises bow draw speed by plain points.
+- Resistances are simpler. There is now one resistance for each kind of harm, each a plain number. Fire resistance makes fire hits hurt less and also makes you slower to catch fire, and the same goes for each of the others with bleeding, sundering, concussion, frostbite, shock, rot and corruption. Hover over a resistance on your character panel to see exactly what it does for you.
+- Armour is rebalanced around the new resistances. Robes ward against fire, frost, lightning and dark magic. Hunting leathers stand up to arrows, the cold and the wilds. Hide and padded watch gear soak thrusts and heavy blows and keep rot at bay. Mail and plate turn blades and blows best. Better sets of each kind resist more.
+- Gaining maximum health now gives you that health right away instead of leaving a gap in the bar, and losing it takes the same amount back, so swapping gear never heals you.
+- Every number you see is a whole number. Armour, weapon damage, potions, food and your Path gifts were rounded, and armour sets still add up to what they gave before. Sensitivity and brightness in the settings read as whole numbers too.
+- Reworking your Path points at an Elysia shrine is now free, so try a second Path whenever you like. Rework asks you to confirm first.
+- Every Path ability's icon now shows the weapon it is used with. Ruin shows a greatsword rather than a hammer.
 - The chest by the shrine nearest the crypt holds what you need for the road, a pair of linen boots, a little gold and two healing potions, instead of a light staff. Everyone in your group gets their own share.
+
+### Crafting and gathering
+- Smelting a bar at the smelter now burns two pine as fuel.
+- Some crafted items, like gem staffs and heartwood weapons, are now worth more than what goes into them. Bounties pay a little less, the Hollowed wardens drop less gold, and the gravedigger's quest now pays gold.
+- Each crafting station now lists only what can be made there, and gear you can craft shows its stats and how it compares with what you wear before you make it.
+- Gathering sounds now land right as your axe, pick or knife strikes.
+- Many more herbs grow across Pinewood, each where it would naturally grow. Greyleaf turns up in small patches everywhere, Bloodcap in the shade of the southern woods, Frost Lily in the cold northern hills and more.
+- Herbs are much easier to find. Each one is a small clump of flowers in its own colours, white Greyleaf, blue starred Frost Lily, purple Wolfsbane, yellow Ember Shroom and a blue star for the rare Elysia's Tear, Bloodcap in fuller clumps, and Ashroot, now called Ashflower, as a tall clump of red poppies. Every herb's icon shows its new look.
+- Frostmoss is now called Frost Lily, and Emberthistle is now called Ember Shroom.
+- What the Thornwardens drop is worth crafting now. At the forge their heartwood makes the Heartwood staff, the best nature staff in Pinewood, and the Heartwood Longbow, the hardest hitting bow of wood. At the alchemy table living bark brews the Barkskin Tonic, which toughens your skin for a while, and glowing sap makes the Sap Salve, which draws out rot and keeps it at bay for three minutes. Glowing sap is also the glue in the bronze tipped bow and the finest leathers.
+- Brannoc's forge in Greywatch is rebuilt. A stone hearth with bellows, an anvil with its tongs and hammer, a quench barrel, a coal pile and a workbench of tools sit under a roof that now rests on its posts. Bars are now made at the big smelter at the back, its own station beside the forge, and once the village relights the forge it roars. The tanning rack beside it is a proper drying rack hung with hides.
+
+### Quests
+- Quests now pay only in gold, and more of it. Soulthread comes only from defeating foes, and waking a shrine no longer grants any.
+- Hold the Path gathers all eight Hollowed on the hill path below the gate. Half of them waited much further down the trail, where you could not see them from the marker.
+
+### World
+- The Hollowed camps are grimmer. Towers of skulls mark the way in, bone stakes line the path, and the vampire who rules each camp keeps a ring of candles round its heap of skulls. The caged dead are still in their cages. Crows gather overhead, the birds fall silent, and a low dread hangs over the place. The Hollowed raise nothing of their own, so the old tents and the broken cart are gone, and only cages and heaps of bones stand where they were.
+- The crypt where you wake is bigger, with a chamber for each first lesson. Find your lantern and look over your tomb, then open the chest, then dress and choose your weapon. Each door opens once the lesson behind it is done, for everyone in your group. A soft light shows where to go next, and a short hint card shows your own key for each step. The chambers look the part now. The shrouded dead rest on stone biers where you wake, the burial linens are kept beside a shrouding table, and stone figures keep their vigil over the weapon slab, among banners, pillars, urns and candles burnt low.
+- Grass now reaches farther into the distance, so you no longer see it grow in as you walk.
+- Small trees, saplings and bushes now draw much further out and fade in gently, so they no longer pop into view a few steps ahead.
+- Much less floats in Pinewood. The elder's house in Greywatch sits down on its earthen floor, so its furniture no longer hangs in the air, and the woodpiles, buckets, benches and sacks round the village houses rest on the ground. Floating rocks north of Greywatch and trees and saplings on the hills are set down too.
+- The spears at the gate's guard post rest in their weapon stand instead of standing up behind it on their own.
+- The lone hut in the graveyard clearing has its whole timber frame, so its roof sits on walls instead of floating high over them.
+- The square hole in the hillside below Greywatch, west of the hill path, is filled into a gentle slope.
+- The weapons you choose from when you wake now lie neatly on a flat stone slab, none hanging off its edges, with the candles standing on its back corners.
+- A boulder that had pushed through the wall of the crypt's first chamber, beside the chest, is gone.
+
+### Interface
+- Every stat is spelled out in full on tooltips, with one stat on each line, and your character panel shows your real stamina cost per roll and stamina per second. Shields, staves and the Bestiary now say things like 60 of every 100 instead of using a percent sign.
+- The little row of marks on each Path card is gone. The rank count at the top shows how far along you are.
+- When your health, stamina or Focus grows, its bar stretches out to its new length with a warm glow, so you see the gain right where it shows.
+- Hover over any stat on your character panel to see what it means and what its number does.
+- When only one thing lies on the ground, the prompt now names it.
+- The fast travel box on the map asks only where you are going, with Travel and Stay. The line under it is gone.
+- Your arrow on the map stands on its own, without the round token behind it.
+- Your arrow on the map points the way you are facing. It pointed the opposite way before.
+- The Bestiary lists deer, the Hollowed farmhands and bandits, every kind of bandit and their two chiefs, and the Thornwardens with their elder. Each shows once you have slain one.
+- Tips that pop up while you play are wider, so long ones no longer stack into a tall narrow column.
 - Food, drink, tonics and oils show what they do in their tooltip, how much they restore, what they cure, and each effect with how long it lasts.
 - Ability descriptions in the Paths list are rewritten. They no longer mention the old attunement tables or repeat which staff a spell needs. Pyre now sets its target burning, Chain bolt leaps to three more foes, Glacial spike builds frostbite that can freeze a foe solid, and Thorn volley leaves its target bleeding.
+- A chest you have opened shows it. Its lid lifts as you open it and is left a little ajar for you, while it stays shut for anyone in your group who has not opened it yet.
+- Putting a staff, bow or greatsword on your back, or taking it off, is much quieter.
+
+### Performance and privacy
+- Smoother play. Enemies are ready before you reach their camps, so the hitch when a pack appears near the old waystation and the woodcutters' camp is gone. On High, only the few torches and fires nearest you cast shadows, and distant enemies animate a touch less often where you could never tell.
+- A much smaller download. Textures are packed far more tightly and no larger than the screen can show.
+- The privacy policy explains the new sender code that comes with feedback you send. It is made from your Steam account so misuse of the Feedback box can be stopped, and your Steam ID itself is still never sent.
+
 ### Fixes
 - The quest marker no longer points at far away Hollow when you come back from a shrine. It points at the ones the quest is about, or at the place itself.
 - If Ser Corwen defeats your whole party, the creatures he called up vanish, so he waits for you alone when you come back.

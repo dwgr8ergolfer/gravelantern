@@ -5,10 +5,8 @@ permalink: /patch-notes/
 
 # Heirs of Elysia Patch Notes
 
-What changed in each version, newest first.
 
 ## v0.1.9
-This update brings together everything from v0.1.7, v0.1.8 and v0.1.9.
 
 ### New
 - Nails are here. Hammer them out of scrap iron at any forge, five from each piece. Mending the empty houses in Greywatch and raising the palisade now need nails as well as pine.

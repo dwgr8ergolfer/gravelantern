@@ -7,6 +7,37 @@ permalink: /patch-notes/
 
 What changed in each version, newest first.
 
+## v0.1.9
+### Changes
+- Armour no longer has general defense or magic defense. Each piece now lists one resistance for each kind of harm, Slash, Pierce, Blunt, Fire, Frost, Lightning, Nature, Dark, Light and Arcane, and its old defense now counts toward each of them, so it protects you just as well as before.
+- No more percentages on gear. Light armour gives a few extra stamina each second, heavy armour costs a few, medium and heavy armour make each roll cost a few more stamina, and they keep a point or two of Hollowing off each hit (a hit always gives at least 1). Hunting gear raises bow draw speed by plain points.
+- Every stat is spelled out in full on tooltips, with one stat on each line, and your character panel shows your real stamina cost per roll and stamina per second. Shields, staves and the Bestiary now say things like 60 of every 100 instead of using a percent sign.
+- Gaining maximum health now gives you that health right away instead of leaving a gap in the bar, and losing it takes the same amount back, so swapping gear never heals you.
+- Quests now pay only in gold, and more of it. Soulthread comes only from defeating foes, and waking a shrine no longer grants any.
+- Executions play more slowly so you can enjoy every blow.
+- Copper weapons stagger a little harder than scrap ones, and bronze a little harder again.
+- Smelting a bar at the smelter now burns two pine as fuel.
+- More deer herds roam the woods.
+- Deer run at a pace that suits their stride, and wolves and deer fall limp when they die.
+- Frostmoss is now called Frost Lily, and Emberthistle is now called Ember Shroom.
+- A third Thornwarden grove stands in the woods.
+- Grass now reaches farther into the distance, so you no longer see it grow in as you walk.
+- The greatsword is quieter when you draw and sheathe it.
+- After you finish a quest for someone, you can ask if there is more you can do and hear their next task straight away.
+- The guards at Rook's camp now walk a round of the camp instead of standing in place.
+### Fixes
+- The quest marker no longer points at far away Hollow when you come back from a shrine. It points at the ones the quest is about, or at the place itself.
+- If Ser Corwen defeats your whole party, the creatures he called up vanish, so he waits for you alone when you come back.
+- Falling to Ser Corwen brings you back at the shrine you woke outside the crypt instead of back in the crypt.
+- Every sound out in the world now fades with distance, so far away fights, doors and shrines no longer sound as if they were right beside you. A loud cry that rang out across the whole map whenever a foe gave up the chase is gone too.
+- Foes no longer slide across the ground while they fidget and look around.
+- The crypt where you wake has a proper stone threshold at its door, and the gap in its outer wall at the corner is closed.
+- The houses in Greywatch have whole floors in every room, so you no longer drop onto the dirt when you step inside, and their door steps stand outside the doors.
+- The woodcutters' pay chest is a real chest you can see, the gravedigger's hut has a door that opens, and the graves around it no longer stand under its roof.
+- Big rock piles in the hills now sit in the ground instead of hanging over the slopes, and the trees and bushes that grew on them came down with them.
+- Gardens no longer grow inside the larger houses in Greywatch.
+- The torn deer and the clawed trunk in the eastern woods now show something to look at, and the folded note by the river and the waystation ledger lie where you find them.
+
 ## v0.1.8
 ### Changes
 - Wolf packs, deer herds, bandit and guard patrols and camps now come in different sizes, so no two groups look alike. A pack might be a lone wolf or five of them. Groups still grow when more of you are near.

@@ -6,6 +6,46 @@ permalink: /patch-notes/
 # Heirs of Elysia Patch Notes
 
 
+## v0.1.10
+
+### Changes
+- When a group of foes notices you, each one turns to face you a moment apart instead of all wheeling round at once.
+- Ser Corwen fights with his sword far more. He circles and waits less, strikes from a little further out, and casts his dark bolt only now and then.
+- The line under your heir on the main menu is gone. You can still drag your heir to turn them.
+- Copper and bronze bars are proper cast ingots with a metal shine, so they no longer look like planks of wood.
+- Putting your gear away with R now puts your shield on your back too, with your weapon over it.
+- When an enemy dies, whatever it was saying leaves the screen at once.
+- The health, stamina and Focus bars no longer show a mark partway along, so each fills in one smooth run.
+- No more percentages anywhere. Path gifts are whole numbers you can read at a glance, like +2 spear damage or +2 poise per rank, and the same goes for life skill perks, rings, arrows, potions and ability texts.
+- The game now runs on DirectX 12 only, which makes the download smaller.
+- Executions end about a second sooner, so you are free to move right after the final blow.
+- A Hollow killed by an execution always falls instead of staying on its feet.
+- A Hollow still climbing out of the ground can no longer be staggered.
+- The gravedigger's hut door is tall enough to walk through again.
+- Nights are a little darker.
+- Every quest in the journal now has a short summary of what it is about.
+- Deleting a world takes it off the Continue button.
+- Every road gives its running pace along its whole width, including the lanes, the paths into the villages and the stretches where two roads meet. Patches of grass that had crept into the middle of the roads are dirt track again.
+- Two more ruined farms stand in the empty meadow, one abandoned in a hurry and one where the dead were laid to rest.
+- The books in the crypt rest on lecterns standing on the floor, and the lecterns no longer poke through the roof.
+- The open tomb in the crypt no longer shows a black slab over its opening.
+- The cutting down to the crypt door is walled in stone, so the hillside no longer stretches into a smeared cliff.
+- The ground of the Greywatch square is packed earth instead of meadow grass.
+- The things on the cooking crate in Greywatch sit on its lid instead of hanging over its edges.
+- The Greywatch palisade no longer flickers between its broken and mended look from a distance.
+- The starting weapons laid out on the crypt slab are the weapons you actually take, and the bow lies on the slab instead of sinking into it.
+- Choosing the staff in the crypt now asks you to affix a gem, Garnet for fire, Sapphire for frost and so on, so you know from the start that the gem decides what a staff casts.
+- In the house for sale in Greywatch, the door leaves set flat against the walls no longer offer to open onto a wall.
+- Music streams as it plays instead of loading whole, so the game holds less in memory.
+- Groups of foes never form smaller than they should, so quests that ask you to clear a spot always have enough foes to finish them.
+- The wanted poster and a few notes around the world read more cleanly.
+- You can have two foods in effect at once, and never the same dish twice. Trying to eat more tells you why instead of doing nothing.
+- In a fight, tapping the dodge key rolls the moment you press it. Keep holding it and you run on out of the roll. Away from fights a hold still sprints at once and a tap rolls.
+### Fixes
+- Defend Rook's camp now always begins when you reach the camp, from whichever side you arrive.
+- Walking up to a place a quest sends you to counts even if you were already standing there when the step began.
+- The spear's third blow, and any lunging blow, now ends in front of the foe you swing at, even one a little to your side, instead of carrying you past it.
+
 ## v0.1.9
 
 ### New

@@ -6,6 +6,48 @@ permalink: /patch-notes/
 # Heirs of Elysia Patch Notes
 
 
+## v0.1.14
+### Crafting
+- The crafting screen now speaks in pictures. Recipes are a grid of item pictures with the name on hover, bright when you can make them now and dimmed when you cannot.
+- Recipes a higher skill opens at a station show darkened with a lock and the level they need.
+- Materials show as pictures with how many you have and how many you need under each, green when you have enough and red when you are short.
+- What a piece of gear gives shows as small pictures with numbers beside them, against what you wear.
+- The kind tabs are pictures too, with their names on hover.
+
+### Fixes
+- The screen no longer stays black after travelling to a shrine.
+- Rings no longer drop from foes or turn up in chests.
+- The Thornwarden Elder's health bar no longer shows while you fight ordinary Thornwardens, and Thornwardens no longer jerk round mid fight.
+- Playing alone, the game now pauses only on the pause menu, not while the bag is open.
+- The Paths page no longer has a paragraph of text you do not need.
+- Every candle in the crypt now burns with a flame on its wick and a soft light around it. Stray stone blocks, hidden lamps and a floating candlestick are gone.
+- The steep earth beside the tomb is now faced with rock.
+- Oswin's chair no longer sits inside his table.
+- The gravediggers' hut no longer flickers as you walk up to it, and the totem is out of its fireplace.
+- Two dozen weapons, rings and ores showed a stand in picture instead of their own. They show their own again.
+- The Take everything tip no longer shows for gold you dropped yourself, and it closes once you pick something up.
+- Tracker knights now wait until a boss fight nearby is over before they come for you.
+
+### Combat
+- Lunge is now one thrust for every sword, with a shield or without.
+- Oswin no longer makes a green ring of fire. He raises the dead again and again, drains them sooner and heals more from them, and his bolts sound as they fly.
+- Every blow of an execution now lands with a heavy thud, not just the last.
+- Thrown daggers and the bandit archer's arrows now make a sound as they leave the hand.
+
+### Animation
+- Chopping now holds the axe in both hands all through the swing, so it never floats beside a hand.
+- Your shield is now held the right way round.
+- A sword and shield on your back sit lower, so your head shows above the shield.
+- Drinking a potion now closes your hand around the flask.
+- A small jump holds its takeoff pose until you land. The falling pose only plays on a real drop.
+- Guarding while stepping sideways turns your whole back instead of twisting at the belt.
+- Villagers, Elder Marek among them, now step in time with how fast they walk instead of shuffling.
+
+### Looks
+- Fires and lanterns are softer and easier to look at, and light more of the space around them.
+- Every item and Bestiary picture has been made again with clean edges and no black patches on metal. Tin ore looks like pale metal.
+- Bestiary pictures sit on a dark plate with a gold rim.
+
 ## v0.1.13
 ### World events
 - Some nights, once Greywatch's palisade stands, a horn sounds from the west gate and the Hollowed come up the road to raid the village. The raid shows on your map. Beat them all and the watch pays every heir who stood at the gate. Hold out till dawn and the rest drift back into the trees.

@@ -6,6 +6,216 @@ permalink: /patch-notes/
 # Heirs of Elysia Patch Notes
 
 
+## v0.1.13
+### World events
+- Some nights, once Greywatch's palisade stands, a horn sounds from the west gate and the Hollowed come up the road to raid the village. The raid shows on your map. Beat them all and the watch pays every heir who stood at the gate. Hold out till dawn and the rest drift back into the trees.
+- A bigger party faces a bigger raid. The Hollowed don't get any tougher, there are just more of them.
+- The raid's horn wakes anyone asleep, and no one can go to bed until the raid is over.
+- Some mornings Hollis Pell, a travelling trader, stops his cart outside the west gate for a day. He sells blade oils, a purging draught and silver that no one else in Pinewood has, and his cart shows on your map while he is there.
+
+### Crafting
+- Every gathering tool now comes in scrap, copper and bronze at the forge. The scrap skinning knife has a recipe, and there are new scrap, copper and bronze sickles. Better sickles gather herbs faster.
+- The smelter can turn five scrap iron and one coal into an iron bar. There is no coal to be found in Pinewood yet.
+- A recipe's materials now show each one's icon, name and how many you have of how many you need. A material you are short of shows dimmed, and its description shows on hover.
+
+### Paths
+- The Knight Errant, Vanguard, Firebrand Archer and Ashfrost Paths hit less hard, and Thornspear hits harder, so no Path pulls far ahead of the others.
+
+### The crypt
+- The wall torches now hang flat against the stone with a real flame, and their light is softer.
+- The waking chamber no longer glows from nowhere, and every candle that seems to light a room now burns.
+- Light from the crypt no longer shines up through the grass above it.
+- The weapons now lie on a wooden table that stands out from the floor.
+- Wall carvings sit flush with the walls, and banners no longer run into them.
+- The rats now pour out of holes at the foot of the walls instead of solid stone, and none can end up in the ceiling.
+- The two reading stands that stood on the grass above the crypt are back inside it, each with its book. One book now lies on a tomb lid.
+- The finds around the grave beside the royal tombs have room of their own, and the handkerchief and note lie where you can see them.
+- Outside the crypt, the hill now rises to the tops of the walls around the door, the loose wall on one side now meets the crypt front, and the two statues by the door face each other.
+- A shrine's tall beam of light now fades away once you have found it. Its glow and hum stay.
+
+### Fixes
+- Ser Corwen now drops a purse of gold when he falls.
+- Every boss fight now starts with you locked on to the boss, so the tip asking you to lock on is gone.
+- A foe killed in the air or over a step now falls to the ground instead of hanging there.
+- Herbs can be walked through and can no longer be climbed onto.
+- Willem's patient now lies asleep in a real bed.
+- The old fence posts are gone from the road where Ser Corwen fights.
+- Oswin now carries a purse of gold.
+- Nettles and leaf piles can no longer be climbed onto.
+- Chests no longer sit on top of the notes and finds beside them.
+- A bandit could appear inside the wall of the hall at the bandit hold. It now steps out of the doorway.
+- The glow at the pilgrims' camp no longer shines up from under the ground.
+- A light in the crypt and one in the mine now have a candle and a lantern that cast them.
+- Thrown spears fly point first again.
+
+### Combat
+- Striking a foe from behind now deals half again as much damage, or a quarter more on bosses and camp leaders, with a heavier hit and a flash where it lands.
+- Ser Corwen's leaping strike now lands in flame. It fills most of your Burn meter, so roll out of the way.
+- Shield Bash now charges forward behind the shield and slams it home as the run ends.
+- Duel now teaches Twin counter at rank 8. Cross your twinblades to parry a blow from the front, then lunge through with both.
+- Chopping a tree now holds your axe as a long felling axe in both hands, as the swing needs, and you stand back so the blade bites the bark.
+- Jumping now plays a proper takeoff, with a forward leap when you jump on the run.
+
+### Polish
+- The spot where Ser Corwen keeps his watch now shows scorched ground, a planted sword and drifting embers, and a soft glow lights the fight after dark.
+- Rook's camp has one fire now, and it is the one you cook at.
+- Long speeches now come a part at a time. Press Continue to read on, and the choices wait for the end.
+- The On the Road boost now lapses while you are in a fight.
+- Every crafting station lists only what your skill lets you make there, and more appears as your skill grows. A line tells you what your next level brings.
+- The crafting screen is calmer. The list on the left shows only each recipe's picture and name, with what you can make right now at the top and a dot on new recipes. Pick one to see its materials, what it gives and how it compares with what you wear, with one big Craft button, the amount and Craft all beside it.
+- Crafting has tabs for each kind of thing a station makes and a search box.
+- Nothing is crafted from the bag any more. The scrap sword, club, buckler, blank staff, pickaxe and axe are made at the forge, and the hunter's shortbow and simple arrows at the carpenter's bench.
+- Staff icons show the staff's head, so they read clearly in small slots.
+- Staffs and other two handed weapons no longer call themselves greatswords in their descriptions.
+- A shield carried on the back sits higher and a little smaller, so your arms no longer pass through it.
+- Bestiary pictures sit on a lit plate of their own, and foes you have not met show as a clear dark shape.
+- Playing alone, the time of day now waits while you are in the bag, the map or the pause menu.
+
+### Words
+- Inscriptions now read, rather than say. The tomb inscription quotes only the carved words.
+- The torn diary page, the handkerchief and the sickroom patient have clearer names and wording.
+- Rot Rats use the same name everywhere, and the plague is called the Hollowing throughout.
+- Rank counts read properly for one rank, and the Paths page explains the Place rank button.
+- The healing, stamina and focus tonics have new descriptions that no longer repeat their effects.
+- The ashroot porridge, roasted meat and berry bread now say what they are instead of repeating their effects.
+- Twin counter has its own icon.
+
+## v0.1.12
+### Homes
+- Plots of land are for sale in Greywatch once it has been rebuilt, and out in the wilds near some shrines. Each has a price sign standing on it. Use the sign to buy.
+- Plots come in three sizes. Bigger plots cost more, and plots inside Greywatch cost more again for the spot.
+- Taxes are paid every 30 days and depend only on the land itself. The first 30 days come paid with the land.
+- While you stand on a plot, its edges show faintly on the ground.
+- Right click a piece of furniture or a house in your bag to place it. A see through preview shows where it goes, green when it fits and red with the reason when it does not. Q and E turn it and left click puts it down.
+- Hold the interact key by a piece you placed to pick it back up. A house asks first and brings everything inside it along.
+- If you sell your land or it is taken back, everything you placed on it comes back to your bag.
+- Four houses to place, from a small log hut to a long timber house. Each has a door that opens and shuts like any other.
+- Give your home a name from your plot's sign menu. The name shows on the world map with a home marker, and a sign stands by your door.
+- Over forty pieces of furniture to make and place, including beds, chests and trunks, wardrobes, tables, chairs and benches, candles and lanterns, a stone fireplace, rugs, paintings, banners, a mirror, shelves, barrels and crates, yard braziers, torches and a lamp post, and more.
+- Paintings, banners, the mirror, shelves and wall torches hang on the walls. The candle wheel and hanging herbs hang from the ceiling.
+- Small pieces such as candles, books, plates and vases can stand on a table. Picking up the table brings them along.
+- Houses have wooden floors.
+- Stick, wattle and split rail fences for the yard. A fence set down near the end of another lines up with it, even round a corner.
+- A yard gate that opens and shuts like a door, and a plank walk and a stone path to lay from the gate to your door.
+- Wood stains and paints to make at the carpenter's bench, with honey oak, walnut and ebony stains, whitewash, and barn red, woad blue and moss green paints. Right click one in your bag and aim at a wooden piece on your land to see the colour on it, then click to brush it on.
+- Any bed you place on land you own or share can be slept in at night, just like a bed in a rented cottage. Nobody else can sleep in it, and it can't be picked up while someone is asleep in it.
+- Waking at dawn in your own bed leaves you Rested until nightfall, shown with your other buffs. While Rested you earn more Soulthread and life skill experience. The more comfortable the house, the bigger the bonus, from 5 up to 25 percent.
+- Every chest on your land opens the same home storage, so whatever you put in one waits in all of them. A plain chest adds 20 slots and a travel trunk 30. Crafting stations near your chests can use what is stored.
+- Crafting stations of your own to make at the carpenter's bench and set up on your land, namely a forge, a smelter, an alchemy table, a tanning rack, a cooking fire and a carpenter's bench. Each works just like the one in Greywatch, and your own forge and smelter are always lit.
+- A mailbox for your yard. Quest rewards and gifts that will not fit in a full bag are no longer lost. They wait in your mailbox until you have room, and a notice tells you so.
+- Home scrolls, made at the alchemy table. Read one and you are carried to your own front door. They need a home to go to and can't be read while enemies are hunting you.
+- Candles, candlesticks, sconces, candle wheels, lanterns, braziers, yard torches, lamp posts and fireplaces you place now give off warm light, with a real flame where there should be one.
+- Trophies from great foes and rare beasts now hang like any other wall piece. Put them on whichever wall of your home you like, as many as you have, and take them down again whenever you want.
+- Armour stands and weapon racks, made at the carpenter's bench. Hang the armour you wear on a stand and swap back into it any time. Look at a spot on a rack to rest your weapon there or swap it for the one already there. Everyone who visits sees your real gear.
+- Share your land. At your plot's sign you can let any heir in your world use your chests and crafting stations and build on your land, make them a co owner, or take it back. Friends open your own home storage from any chest on your land while you're in the world, and nobody else can work at your stations or build there.
+- A visitor bell. You get a notice whenever another heir steps onto your land.
+- Travel to your own land from the world map, just like travelling to a shrine. Your plots show on the map, and you are set down at your front door.
+- A bar fills while you hold the interact key to pick a piece back up.
+- Placing, picking up, staining and painting furniture, and swapping gear at an armour stand or weapon rack all have their own sounds.
+
+### Rebuilding Greywatch
+- The main quest Rebuilding Greywatch is new from the middle on. The empty houses are too rotten to mend, so the heirs tear all six down, and each one comes down in a cloud of dust for everyone to see.
+- Pine and nails brought to the yard by the forge raise Greywatch's first carpenter's bench, and the quest ends with a stool made there, your first Carpentry.
+- When it is done, plots go on sale where the houses stood, and a land agent comes to Greywatch. Wendel Marsh sells plots, buys them back for part of their price and takes their taxes. The more Greywatch trusts you, the better the ground he will sell you.
+- The quest no longer asks for stone.
+- Fixed handing over one material at a place that takes several counting toward the others too.
+
+### Carpentry
+- A new life skill. Furniture, houses, bows and arrows are made at a carpenter's bench. Greywatch gets its own during Rebuilding Greywatch.
+- Bigger houses need more Carpentry. The log hut opens at level 2 and the timber longhouse at level 12.
+- Bows and the copper and bronze arrows moved from the forge to the bench. The hunter's shortbow and the simple arrows can still be made anywhere, and now train Carpentry.
+
+### World
+- The crypt where you wake feels lived in by the dead now. The great hall holds the tombs of the old royal line with a candle lined walk and a faded runner, and every chamber has more of the shrouded dead, shelves of urns and skulls, hanging chains, stores and bones. The way through, the doors and everything you use stay clear.
+
+### Combat
+- Hits shake the screen more, and heavy attacks, combo finishers and killing blows shake it harder still. The camera shake setting and the hit shake slider still turn it down or off.
+- Heavy attacks and big hits land with a deep, heavy thud under the usual hit sound, for blades, blows and arrows alike, and it is louder the harder the blow.
+
+### Paths
+- Knight Errant and Skirmisher swords and the Wildfire nature staff hit a little less hard, and Paladin light hits harder, so every shared Path sits closer to the others.
+
+## v0.1.11
+### Controller
+- Bumpers step through the tabs of your bag, so Paths, Journal and the Bestiary are all reachable on a controller.
+- The View button in your bag opens the world map. On the map the left stick pans, the triggers zoom, the bumpers pick a woken shrine and A asks to travel there.
+- Dialogue choices can be picked with the D pad and A.
+- Click the left stick to put your weapon away or draw it.
+
+### Voices
+- Your heir's shouts now follow the weight of the weapon. Twin blades, bows and staves are quieter, greatswords and axes are heaved, and a heavy blow with a heavy weapon gets a full battle shout.
+- Your heir grunts when a blow lands on their guard, cries out when staggered and gasps for breath when stamina runs out.
+- Every enemy, beast and boss now shouts, growls or snarls as it attacks and cries out when you stagger it.
+
+### Trophies
+- Every boss now leaves a trophy for each heir who fought it, and red deer and grey wolves rarely leave one too.
+- Your house has a trophy wall above the bed. Stand at it to hang a trophy from your bag, or take one down to make room.
+- Your trophies stay on the wall when you leave and come back. If a house is ever taken back for unpaid taxes, the village elder keeps them for you.
+
+### Paths
+- Spell bolts no longer carry a grey ball under their fire, and every spell effect now shows at its intended size
+- Big area spells are cleaner: no more blinding flash, starburst or smoke dome, so you can still see the fight
+- Small touches like casting at the hand or marking a foe use a small effect of their element instead of a huge blast
+- Lightning areas are white and blue like the rest of your lightning
+- Lasting fields no longer set off a big blast on every foe they strike each second, only a small hit of their element
+- Snares no longer burst in a huge green blast, and nature spells lose their bright green sun ball
+- Weapon oils show as a small glow along the blade instead of a large flame
+- Every shared Path is now a full Path of its own. Rank 1 teaches an ability, rank 5 a passive, rank 10 makes the ability stronger, rank 15 makes the passive stronger and rank 20 teaches a big finishing move. Each ability works with either of the two weapons its Path is made from.
+- In co op, each partner's plate now shows their highest Path and its rank under their name.
+- The first time you unlock an ability, a card above your ability bar shows its icon, name and what it does, with a chime and a soft glow on the key it sits on. Each ability gets this moment once.
+- Shared Paths are now a discovery. They stay hidden until you have at least one rank in both of their Paths, then a chime and a card reveal the one you found. Once revealed they stay known, even after a rework.
+- Each starting Path's ultimate now needs rank 20 in that Path.
+- Every Path rank now teaches one new thing at most. A starting Path's mastery comes a piece at a time, with its passive at rank 10, its signature move at rank 15, Devotion at rank 18 and the ultimate at rank 20. Staff finishers from range open at rank 4.
+- Devotion. Walk a starting Path to rank 18 without putting any ranks into a shared Path, and you get a strong extra passive, such as 15% more sword damage and 25 stamina back on each parry. A free rework at a shrine lets you walk one Path alone again.
+- Ability texts, Devotion and life skill perks show whole number percentages again, like 150% of your blow or +10% mining speed.
+- Every ability tooltip now plays a short clip of the ability in action, filmed in daylight.
+- Signature moves that used to be silent now have their own sounds, from the cast to the hit.
+- Reaver's Reaping Arc, Thunderbreak's Thunderfall and Charged Swing, Blightroot's Rootrend and Rotting Blows, and Stormdancer's Thunder Step hit less hard. They were far ahead of the Paths they grow from.
+- Knight Errant's shield bash after Oathguard hits less hard.
+- Every shared Path was weighed again on its whole role, counting healing, protection and how much damage you take, not just the damage you deal. Mixes that kept you much safer than their Paths hit less hard, and weak mixes hit harder, most of all those built on the frost staff.
+- Shatterfrost's Shatter and Pyreknight's Cinder Edge burst hit harder.
+### Resistances
+- Resistances now show as the percent of damage they stop, in whole numbers. The resistance from every piece you wear adds up, to at most 80%.
+- There is no hidden general defence any more, on you or on your foes. Each damage type has its own resistance, and that is the only number that counts against it.
+- Every bonus, cut and chance in the game now reads as a whole percent, the way Path texts do. Staffs say how much harder their spells hit, shields how much damage they block, and potions, rings and the stats page follow suit.
+- Every kind of armour now has its own strengths instead of resisting a little of everything, and every set of a kind resists the same two things, with better sets resisting more. Mail and plate stop blades and points, padded and hide armour soak heavy blows and the cold, hunting leathers turn arrows and the wilds, and robes ward off dark magic and fire. Pick your armour for the fight ahead.
+- Armour resistances are much lower in the first region, so there is room to grow in the lands beyond. A full set of the best armour here stops 16% at most.
+### Greywatch
+- The market square starts bare. Elder Marek asks for four new stalls built from stone, pine, nails and linen, and each part goes up the moment its share arrives, footings first and awnings last.
+- Once the stalls stand, four traders the Hollowing scattered can be brought home, a baker, a herbalist, a fletcher and a tailor. Each one walks back to his own stall and opens his shop.
+- The fletcher now sells the blunt and fire arrows. Rook still sells bows, bone and bronze arrows.
+- Elder Marek asks for a barracks for the watch, raised in stages from stone, pine and nails. Until it stands, only the two guards at the west gate keep watch. Once it stands, the watch walks its rounds again.
+- Four guards of the watch are held captive out in Pinewood. Free them and each one comes home and starts walking a road for Greywatch.
+### Crafting and gathering
+- Mining copper or tin often breaks loose some stone. Greywatch's building work now needs it, from the empty houses and the palisade to the market and the barracks.
+- Rough gems can be cut at a forge. Set a cut gem in a staff at an alchemy table, and the staff's spells hit 5% harder on top of its metal.
+- The bandit chiefs sometimes carry a silver or gold ingot.
+- Emberthistle costs 4 gold at the herbalist, so her own stock can no longer be turned into ember potions for a profit.
+### Abilities
+- Twin blade executions are back. Duel teaches them at rank 3, like the other weapon Paths.
+- Spells striking a leather or bark clad foe now sound like they land on it.
+- A sundered foe now shows faint dark motes on its body while its armour is broken.
+- Battering Ram, Unstoppable, Through the Guard and Hit and Run now show on your heir while they last, so you can see when you cannot be stopped, when your guard is up and when your free blow is waiting.
+### Technical
+- New Upscaling setting with Native, Quality, Balanced and Performance. The game draws fewer pixels and rebuilds a sharp picture, for more frames on any graphics card.
+- Fast travel now loads the place you are going while the screen fades, so you arrive in a world that is already there.
+- In co op, a dodge you pressed in time on your own screen now counts even when your connection to the host is slow.
+- Saved looks and achievements are now written safely, with a backup, so a crash or power cut while saving can never break them. Worlds already worked this way.
+- Crash reports now say where in the world the crash happened, to help us fix it faster. Nothing personal is sent.
+- Our test runs now note every stutter and where it happened, so we can smooth out the rough spots.
+- Updates are now laid out so Steam only downloads the parts that changed, which makes patches smaller.
+- A few settings names lost stray dashes and colons.
+
+### Performance
+- Grass is a quarter thinner at every quality level, for smoother frames outdoors.
+- On very wide or large screens the High default now draws small plants one step lower, so they fade a little sooner in the distance. You can raise Foliage again in Settings.
+### Fair play
+- You can only rest at a shrine when you are standing at it.
+- The server now catches players moving faster than the game allows.
+### Fixes
+- Foes that only come out at night, or once something in the world has changed, now come back each time they should instead of only once.
+- The game no longer uses more and more memory the longer you play. Ability previews on the Paths page now load only while you look at them, so opening the bag stays light.
+
 ## v0.1.10
 
 ### Changes

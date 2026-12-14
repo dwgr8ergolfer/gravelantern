@@ -6,6 +6,59 @@ permalink: /patch-notes/
 # Heirs of Elysia Patch Notes
 
 
+## v0.1.15
+### New
+- Rings. You now have two ring slots on the Gear page. Forge a Copper Band or a Bronze Band and set any gem in it at the forge. Element gems give that element's damage and resistance, Onyx gives health, Topaz stamina, Moonstone focus and Diamond a little of every resistance. Cut gems give about twice what rough ones do, and bronze more than copper.
+- Setting a new gem in a ring replaces the old one, and salvaging a set ring gives its band back.
+- Onyx, Topaz and Moonstone turn up in copper and tin veins, pots and treasure chests. Diamonds are rare and found only in treasure chests and on bandit chiefs.
+- The Hollow and bandits sometimes carry a plain copper band, treasure chests may hold one, and Corvin sells them.
+- Three of Pinewood's great foes each carry a rare ring of their own, a one in ten chance for every heir at the kill, altar fights too. A named ring can be worn only once.
+- Nettle patches grow all over Pinewood. Pick them for Nettle Fibre and weave three into Linen Cloth.
+- Leatherworking is now Tailoring, done at the Tailoring Table.
+- Greywatch grows as it prospers. Refugees set up camp round a fire inside the wall, townsfolk stop to talk in the streets, banners and flower pots brighten the west street, and at its best street lamps are lit at night. Traders add new goods as the village grows, and villagers have a word for each change.
+
+### Combat and foes
+- Shield bearers now block only with their shield raised, so a bolt or arrow no longer stops against a shield held at their side.
+- You keep only a little of your walking speed while an attack or a spell plays, so a staff can no longer be fired while running away.
+- Greywatch's guards and their healer no longer stand frozen at their posts. They shift, look about and now and then stroll a few steps from their post and back.
+
+### Character and gear
+- Every Pinewood armour piece has a plain name that says what it is and its tier, and each line keeps one colour scheme at every tier while looking a little better each step up.
+- Pinewood armour is made from what it looks like, scrap iron, hide, pelt and linen, and better tiers take more and better materials.
+- Every armour piece gives a bonus for its line, and a full set gives an extra bonus. The numbers show in tooltips and when comparing.
+- Every armour piece now shows when worn, including the caster cowls, several gloves and the crafted coats.
+- The archer armour now climbs in pieces as well as colour, from a tunic to a jacket to a jacket with a satchel.
+- A shield on your back now sits flat and centred between the shoulder blades and stays there while you walk and run. A sword or spear carried with it lies across it.
+- Path gifts that are percents now say so.
+- The five early ring items are gone from the game.
+
+### Crafting and gathering
+- Every station's recipes are grouped by the level they open at, the ones you can reach first at the top.
+- Locked recipes are easier to read.
+- The axe now always meets a tree with its blade, one handed or two.
+- Copper, bronze, silver and gold bars look like real metal bars, tipped so their tops show. Gold is a warm gold, iron dark and dull, silver bright.
+- Rough gems look like dull raw lumps and cut gems faceted and shiny, so the two are easy to tell apart.
+- Nettle patches are easy to spot among the other herbs.
+
+### Quests
+- The waystone road, the tannery and the well in Greywatch can now be finished. The places they send you to appear as soon as you take the quest.
+- A quest's kill step now counts foes you beat before that step began, so a camp cleared early no longer leaves a step stuck.
+- World events now wait until you have left the crypt where you wake.
+
+### World
+- The room where every heir wakes is a little dimmer and moodier, while the floor and the door still read.
+- Every fence along the roads is one kind of fence per stretch, its pieces meeting end to end and standing on the ground. Fallen pieces lie flat in the grass.
+- Roadside grave crosses stand taller out of the grass.
+- A flower bed by a rebuilt Greywatch house no longer straddles its yard fence.
+- The steep banks round a hidden lair and the crypt's outer wall are tidier, with no floating rocks or smeared ground.
+- The candle blocks in front of the shrines are gone.
+
+### Interface
+- Dark item icons are brighter, and bows no longer show a black crescent inside the string.
+
+### Performance
+- A quarter less grass at High and Epic for a smoother frame rate. The meadows still read as full.
+
 ## v0.1.14
 ### Crafting
 - The crafting screen now speaks in pictures. Recipes are a grid of item pictures with the name on hover, bright when you can make them now and dimmed when you cannot.

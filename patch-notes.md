@@ -6,6 +6,73 @@ permalink: /patch-notes/
 # Heirs of Elysia Patch Notes
 
 
+## v0.1.16
+### New
+- Every heir now gets their own loot from every kill. Only you see and pick up what drops for you, so nobody has to race for it. Each heir can also skin a hunted animal for their own share.
+- Once Greywatch is at its most prosperous, a dealer in curios stops his cart outside the west gate some mornings, never on a morning Hollis Pell comes. He sells rare tonics, scrolls that take you home and cut gems.
+
+### Paths
+- Each Path rank now teaches exactly one thing. Bulwark's ultimate is Aegis of the Oath and Dawn's is Elysia's Mercy.
+- Quick shot now hits for 200 percent of your bow's shot instead of 150.
+- Valor, Bulwark, Hunt, Ruin and Lance each teach a new ability at rank 4. Pommel strike breaks a guard and staggers, Challenge turns nearby foes on you, Hunter's mark makes the foe it hits take 50 percent more damage from every heir for 8 seconds, Shoulder charge knocks lesser foes down and Sweeping arc pushes back everything in front of you.
+
+### Combat and foes
+- Executions no longer cost stamina, so you can finish a staggered foe even when you are winded.
+- Fire and frost spells now have their own sound in flight.
+- Ser Corwen now drops only his sword trophy, not a second blade.
+
+### Fixes
+- Heartwood, living bark, pine, cloth, herbs and trophies dropped on the ground no longer look as big as a tree.
+- Elysia's words when you die now stay on screen until you are back on your feet.
+- A damaged render scale setting no longer stops the game from starting.
+- On NVIDIA cards the game no longer turns on DLSS by itself when another upscaler is chosen, which could stop the game at start.
+
+### Interface
+- A new darker look on every screen. Warm dark panels with thin gold edges and small corner marks, plain dark slots, slim gold scroll bars and cleaner buttons, from the main menu and the character creator to the bag, the settings and the trader.
+- The HUD is slimmer to match. Thinner bars in deeper colours, a pale trail that shows the health you just lost, a warmer compass band and a gold rule under the tracked quest.
+- Loading screens show one short tip and nothing else.
+- Life Skills cards show the level, a bar with how far you are to the next level, and every milestone marked as reached, next or locked. The line of help text above them is gone.
+- The bag's sort is just its icon now. Hover it to see the current order.
+- Rates read shorter, such as 30/sec for stamina regeneration.
+- Gear shows its resistances as the damage type pictures with the percent, in the item details and when you hover it.
+- The Village page is cleaner. Each village card shows its trust, prosperity, your houses and its rebuilding at a glance; click the name to open it. The open village shows trust and prosperity bars, its people, and the rebuilding as a list marked done, ready or later.
+- The Journal shows each quest's kind as a small label, a star to show or hide it on screen, its steps marked done or current with a count, and its rewards with their pictures.
+- The Log's filters are picture tabs, each line starts with its kind's picture, older lines fade, and the clock times are gone.
+- New icons everywhere. Stats, damage types, resistances, statuses, menu tabs, map markers and pins all share one clean icon style, each tinted by what it means, and no icon stands for two things.
+- Path gifts show as a number and an icon, with the words on hover.
+- Bestiary drops show as item pictures, with the name and odds on hover, and weaknesses and resistances show as icons only.
+- The Village tab is now Villages.
+- The Gear page shows every stat in one place on the right as an icon and a number, grouped into attack, defence and rates. Stats you do not have yet show dimmed.
+- Each kind of thing has its own colour, so frost never looks like Focus and lightning never looks like the Hollow.
+- The quest tracker shows the quest kind as an icon, and its steps use the new marks.
+- Empty gear slots show a faint outline of what goes there instead of a word under each slot. Hover a slot for its name.
+- The frost icon no longer sits on a stray line.
+- The map legend is a slim column of icons. Hover one for its name, or the question mark for how to use the map.
+- Recipes show their crafting station as a picture, and earned achievements show a tick.
+- Hover a trader's goods to see what the item does and how it compares with the gear you wear.
+- The five new rank 4 abilities show a preview on the Paths page like the rest.
+- The health, stamina and Focus bars are bigger, framed in thin gold, with a shaded fill and their icons in front.
+- The Bestiary is cleaner. Each card shows the creature's picture, name and kill count, its story, and its weaknesses and resistances as small labels with the same pictures the gear page uses. What you haven't learned yet shows a lock with the kills still needed, and creatures you haven't met take up less room.
+- The Paths page is cleaner. Each Path card shows its rank, a progress bar, what every rank gives and a list of what it teaches, marked as learned, next or locked. A small plus on the card places a rank. The long help text now sits behind the question mark, and the ability lists that repeated your bar are gone.
+- New lettering on every screen. A classic serif for titles, tabs and names, and a clean, easy to read face for everything else.
+- Turning a page in the bag now plays a page sound and the page fades in.
+- The bag is laid out like a proper inventory page. Plain text tabs with a gold line under the open one, your gear on the left with your resistances shown as icons, the bag in the middle with the selected item described below it, and your bars and stats on the right.
+- The stats panel lists only what you have. Paths you have no ranks in and bonuses at zero are left out, Soulthread tells you when a point is ready, and the numbers no longer sit against the scroll bar.
+- The Equip and Drop buttons and the help line under the bag are gone, so the bag now runs to the bottom of the page. Drag an item, or right click it (A on a controller), to equip, use or drop it. The item's details show below the bag once you pick one.
+- The bag's filter is now a row of small picture tabs (all, weapons, armor, food and potions, materials, other) with the open one underlined in gold, and the sort sits at the end of the row.
+- The lightning icon is now purple, like the rest of the game's lightning.
+- Item icons show their true colours again. Leather is brown, cloth keeps its dye and scrap iron looks like rusted iron instead of grey stone.
+- Each damage type has one icon, used the same way on gear, the crafting page and the status meters.
+- The marks over people with something for you are bigger and outlined, so they are easy to spot.
+- Finishing a craft plays a sound for that station with a light shake.
+- Crafting no longer lists locked recipes under level headings. Each locked recipe simply shows a lock with the level it opens at.
+
+### World
+- The stone blocks with candles in front of the shrines are gone.
+- The queen's diary now rests on its reading stand in the crypt, and the stand no longer stands alone on the grass above.
+- Elder Marek's house no longer has a hole in its floor.
+- The raised waystones are now broad, rounded standing stones, and they no longer show on the compass.
+
 ## v0.1.15
 ### New
 - Rings. You now have two ring slots on the Gear page. Forge a Copper Band or a Bronze Band and set any gem in it at the forge. Element gems give that element's damage and resistance, Onyx gives health, Topaz stamina, Moonstone focus and Diamond a little of every resistance. Cut gems give about twice what rough ones do, and bronze more than copper.

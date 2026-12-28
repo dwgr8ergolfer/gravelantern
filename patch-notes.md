@@ -1,7 +1,7 @@
 ---
-title: Heirs of Elysia Patch Notes
+title: Gravelantern Patch Notes
 permalink: /patch-notes/
 ---
 
-# Heirs of Elysia Patch Notes
+# Gravelantern Patch Notes
 

@@ -1,13 +1,13 @@
 ---
-title: Heirs of Elysia Privacy Policy
+title: Gravelantern Privacy Policy
 permalink: /privacy/
 ---
 
-# Heirs of Elysia: Privacy Policy
+# Gravelantern: Privacy Policy
 
 **Last updated:** December 8, 2026
 
-Heirs of Elysia is made by **Gravelantern Studio LLC** ("we", "us"), a Vermont limited liability company. This policy explains, in plain words, what information the game sends us, why, who helps us handle it, and what you can do about it.
+Gravelantern is made by **Gravelantern Studio LLC** ("we", "us"), a Vermont limited liability company. This policy explains, in plain words, what information the game sends us, why, who helps us handle it, and what you can do about it.
 
 The short version:
 
@@ -79,13 +79,13 @@ Your saved worlds, characters, and settings are stored on your own PC (or on the
 
 ## 2. How the game uses Steam
 
-Heirs of Elysia runs on Steam, so some things go through your Steam account. Valve, the company behind Steam, handles them under its own privacy policy.
+Gravelantern runs on Steam, so some things go through your Steam account. Valve, the company behind Steam, handles them under its own privacy policy.
 
 - **Your Steam ID** (the number Steam gives your account) is how the game tells your character and saves apart from everyone else's. It stays in your save files and in the saves of worlds you join. It is never sent to us, and it is never put in crash reports, feedback, or gameplay statistics. Feedback carries only the scrambled sender code described above, and gameplay statistics never carry even that.
 - **Steam Cloud** keeps a copy of your saves (your worlds, your heir's looks, and your achievements), if you have it turned on in Steam. Your graphics and control settings stay on each PC.
 - **Playing with friends:** Steam handles invites, "friends only" worlds, and joining a friend from your friends list. The connection between players goes through Steam's relay servers, so other players don't see your IP address.
 - **Finding worlds:** if you host a world with a password, it is listed in other players' "Join a world" list, showing its name and that it needs a password (along with your Steam name, as Steam lobbies do). "Friends only" and "Private" worlds aren't listed publicly.
-- **Rich presence:** your Steam friends can see that you're playing Heirs of Elysia and roughly what you're doing (for example, "In the main menu" or "In Pinewood, 3 heirs"), and players in the same world are grouped together in their friends list.
+- **Rich presence:** your Steam friends can see that you're playing Gravelantern and roughly what you're doing (for example, "In the main menu" or "In Pinewood, 3 heirs"), and players in the same world are grouped together in their friends list.
 - **Achievements and stats** you earn are stored on your Steam profile and shown there, like any Steam game. The stats are simple counts: enemies killed, deaths, bosses beaten, quests completed, and heirs revived.
 
 If Steam isn't running, the game still works: your saves stay on your PC only, and you can play with others by typing in an address.
@@ -147,7 +147,7 @@ Depending on where you live (for example the EU, the UK, or California), you may
 
 ## 7. Children
 
-Heirs of Elysia is not made for children under 13, and we don't knowingly collect information from them. If you believe a child under 13 has sent us information (for example, through the Feedback box), write to us and we'll delete it.
+Gravelantern is not made for children under 13, and we don't knowingly collect information from them. If you believe a child under 13 has sent us information (for example, through the Feedback box), write to us and we'll delete it.
 
 ---
 

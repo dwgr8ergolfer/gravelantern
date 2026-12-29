@@ -19,11 +19,11 @@
 html,body{height:100%}
 body{margin:0;background:#1c1b2b;color:var(--ink);font:17px/1.5 "Open Sans","Segoe UI",sans-serif}
 main{position:relative;isolation:isolate;overflow:hidden;min-height:100%;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(28px,5vh,64px) 20px 0}
-main picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:43% 60%;z-index:-2}
+main>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:43% 60%;z-index:-2}
 main::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0d0e1a66,#0d0e1a33 36%,transparent 50%,transparent 70%,#12111bd9 100%)}
 .lamp{width:clamp(30px,3vw,46px);fill:var(--gold);display:block}
 .fl{fill:#ef8a3e}
-h1{font:500 clamp(46px,min(9.6vw,17vh),190px)/1 Gelasio,Georgia,serif;letter-spacing:.015em;margin:clamp(12px,2.4vh,28px) 0 0;padding-bottom:.08em;background:linear-gradient(#fff0c4,#e6c175 55%,#b98945);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 14px #0009)}
+h1{margin:clamp(12px,2.4vh,28px) 0 0}
 p{margin:12px 0 0;max-width:34em;font-size:clamp(18px,1.6vw,27px);text-shadow:0 1px 8px #000;text-wrap:balance}
 main>picture+svg{flex:none}
 .soon{margin-bottom:240px!important;font:500 clamp(22px,2vw,34px)/1.2 Gelasio,Georgia,serif;color:var(--gold);margin:clamp(14px,2.4vh,26px) 0 0;text-shadow:0 1px 8px #000}
@@ -35,16 +35,18 @@ footer a{color:var(--ink);text-decoration:none;padding:11px 0}
 footer a:hover{color:var(--gold)}
 footer span{color:#c3bbb0;padding:11px 0}
 @media(prefers-reduced-motion:no-preference){.fl{animation:f 3.4s ease-in-out infinite}@keyframes f{0%,100%{opacity:1}38%{opacity:.78}52%{opacity:.96}70%{opacity:.84}}}
-@media(max-width:760px){main picture img{object-position:50% 50%}h1{font-size:13vw}.btn{width:100%}footer{gap:0 24px}footer span{width:100%;padding-top:0}}
+@media(max-width:760px){main>picture img{object-position:50% 50%}.btn{width:100%}footer{gap:0 24px}footer span{width:100%;padding-top:0}}
+h1{line-height:0;filter:drop-shadow(0 3px 8px #000b)}
 h1 span{position:relative;display:inline-block}
-h1 sup{position:absolute;margin-left:.12em;top:.1em;font-size:.2em;line-height:1;letter-spacing:0;color:#e6c175}
-@media(max-width:760px){h1 sup{font-size:.27em}}
+h1 img{position:static!important;display:block;width:min(68vw,118vh,1800px)!important;height:auto!important;object-fit:contain}
+h1 sup{display:none}
+@media(max-width:600px){h1 img{width:min(84vw,400px)!important}h1 sup{display:block;position:absolute;right:-13px;top:0;font:500 13px/1 Gelasio,Georgia,serif;color:#e6c583}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lamp" viewBox="0 0 430 766"><path d="M366 655V679H64L63.5371 679.012C58.7817 679.253 55 683.185 55 688C55 692.815 58.7817 696.747 63.5371 696.988L64 697H366C370.971 697 375 692.971 375 688C375 683.029 370.971 679 366 679V655C384.225 655 399 669.775 399 688C399 706.225 384.225 721 366 721H64C45.7746 721 31 706.225 31 688C31 669.775 45.7746 655 64 655H366Z"/><path d="M397 167V191H33L32.5371 191.012C27.7817 191.253 24 195.185 24 200C24 204.971 28.0294 209 33 209H397C401.971 209 406 204.971 406 200C406 195.185 402.218 191.253 397.463 191.012L397 191V167C415.225 167 430 181.775 430 200C430 218.225 415.225 233 397 233H33C14.7746 233 0 218.225 0 200C0 181.775 14.7746 167 33 167H397Z"/><path d="M174.021 116.877L173.369 116.885C145.847 117.408 123.783 139.971 123.959 167.578L305.904 166.423L305.955 166.418C306.069 166.394 306.154 166.292 306.154 166.171C305.979 138.7 283.742 116.531 256.352 116.358L255.705 116.358L255.552 92.3587C296.493 92.0988 329.893 125.077 330.153 166.018C330.238 179.411 319.45 190.338 306.057 190.423L124.111 191.578L123.959 167.578L99.9592 167.731C99.6984 126.651 132.789 93.138 173.868 92.8772L174.021 116.877ZM255.552 92.3587L255.705 116.358L174.021 116.877L173.868 92.8772L255.552 92.3587Z"/><path d="M280.494 765.283C303.478 765.429 325.435 755.774 340.863 738.738C354.954 723.179 343.999 698.279 323.009 698.153L54.1631 696.551L88.8657 736.586C104.09 754.149 126.143 764.303 149.386 764.451L280.494 765.283ZM149.539 740.451C133.202 740.348 117.702 733.211 107.001 720.866L322.547 722.152L322.865 722.153C323.08 722.154 323.205 722.377 323.123 722.555L323.074 722.628C312.231 734.601 296.799 741.386 280.646 741.283L149.539 740.451Z"/><path d="M246 55C246 37.8792 232.121 24 215 24C197.879 24 184 37.8792 184 55C184 72.1208 197.879 86 215 86C232.121 86 246 72.1208 246 55ZM270 55C270 85.3757 245.376 110 215 110C184.624 110 160 85.3757 160 55C160 24.6243 184.624 0 215 0C245.376 0 270 24.6243 270 55Z"/><path d="M395.163 209L354.638 678H75.3623L34.8369 209H395.163ZM61 233L97.3779 654H332.622L369 233H61Z"/><g class="fl" transform="translate(141 380)"><path d="M95.3633 0.826172C96.423 -0.668026 98.7565 -0.0116288 98.9707 1.80762C104.116 45.5027 123.094 71.6743 131.943 90.4014C135.508 97.9453 139.592 104.205 142.802 115.595C145.249 124.28 147.188 135.948 148 153.443C148 186.235 126.774 214.056 97.3447 223.856C97.7721 222.052 98 220.171 98 218.237C96.3666 193.851 80.5778 187.347 71.3223 158.625C63.7001 187.347 50.089 190.057 49 218.237C49 220.039 49.1977 221.796 49.5703 223.486C20.7053 213.37 0 185.831 0 153.443C2.32888e-05 118.397 16.508 94.3746 36.5586 82.9014C37.8522 82.1611 39.4256 83.1454 39.5039 84.6338C41.633 125.079 83.4003 117.668 83.4004 87.6602C83.4004 57.8362 65.4134 43.0571 95.3633 0.826172Z"/></g></symbol></svg>
 <main>
 <picture><source media="(max-width:760px)" srcset="img/camp_phone.jpg"><img src="img/camp.jpg" alt="A campfire burning among ruined houses at dusk"></picture>
 <svg class="lamp" viewBox="0 0 430 766" aria-hidden="true"><use href="#lamp"/></svg>
-<h1><span>Gravelantern<sup>™</sup></span></h1>
+<h1><span><picture><source media="(max-width:600px)" srcset="img/logo_small.svg"><img src="img/logo.svg" width="1052" height="153" alt="Gravelantern"></picture><sup aria-hidden="true">™</sup></span></h1>
 <p>A co op dark fantasy RPG for up to 6 players with modular skill trees</p>
 <div class="soon">2027</div>
 <a class="btn" href="https://discord.gg/K75dW3SBhh">Join the Discord</a>

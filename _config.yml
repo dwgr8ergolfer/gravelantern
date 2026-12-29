@@ -1,2 +1,9 @@
-title: Gravelantern Studio
-theme: jekyll-theme-minimal
+title: Gravelantern
+description: Gravelantern patch notes and privacy policy
+url: https://gravelantern.com
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default

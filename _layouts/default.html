@@ -5,7 +5,7 @@
 <meta name="description" content="{{ site.description | escape }}">
 <meta name="theme-color" content="#1c1b2b">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-<link rel="icon" href="{{ '/img/lantern.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/img/lantern_icon.svg' | relative_url }}" type="image/svg+xml">
 <style>
 @font-face{font-family:Gelasio;font-weight:500;font-display:swap;src:url({{ '/fonts/gelasio-latin-500-normal.woff2' | relative_url }}) format("woff2")}
 @font-face{font-family:"Open Sans";font-weight:400;font-display:swap;src:url({{ '/fonts/open-sans-latin-400-normal.woff2' | relative_url }}) format("woff2")}
@@ -18,7 +18,7 @@ header{padding-top:26px}
 header a{display:inline-flex;align-items:center;gap:14px;font:500 26px/1 Gelasio,Georgia,serif;color:var(--gold);text-decoration:none}
 header span{display:flex}
 header sup{font-size:11px;line-height:1;margin-left:3px}
-header img{width:auto;height:46px;margin-left:-10px}
+header img{width:auto;height:46px}
 header img.name{width:214px;height:auto;margin:0}
 main{padding-block:26px 60px;overflow-wrap:break-word}
 h1,h2,h3{font-family:Gelasio,Georgia,serif;font-weight:500;line-height:1.15;color:#f6efdf}
@@ -36,7 +36,7 @@ footer{border-top:1px solid #3c3a50;padding-block:22px 40px;display:flex;flex-wr
 footer a{text-decoration:none;padding:9px 0}footer span{color:#c3bbb0;padding:9px 0}
 @media(max-width:700px){thead{display:none}table,tbody,tr,td{display:block}tr{padding:16px 0;border-bottom:1px solid #3c3a50}td{border:0;padding:4px 0}}
 </style></head><body>
-<header><a href="{{ '/' | relative_url }}"><img src="{{ '/img/lantern.svg' | relative_url }}" alt=""><span><img class="name" src="{{ '/img/logo_small.svg' | relative_url }}" alt="Gravelantern"><sup aria-hidden="true">™</sup></span></a></header>
+<header><a href="{{ '/' | relative_url }}"><img src="{{ '/img/lantern_icon.svg' | relative_url }}" alt=""><span><img class="name" src="{{ '/img/logo_small.svg' | relative_url }}" alt="Gravelantern"><sup aria-hidden="true">™</sup></span></a></header>
 <main>{{ content }}</main>
 <footer><a href="{{ '/patch-notes/' | relative_url }}">Patch notes</a><a href="{{ '/privacy/' | relative_url }}">Privacy policy</a><span>© 2026 Gravelantern Studio LLC</span></footer>
 </body></html>

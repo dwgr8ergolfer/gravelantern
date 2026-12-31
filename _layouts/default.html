@@ -15,11 +15,8 @@
 body{margin:0;background:#1c1b2b;color:#e6dfd1;font:17px/1.65 "Open Sans","Segoe UI",sans-serif}
 header,main,footer{max-width:820px;margin:auto;padding:0 20px}
 header{padding-top:26px}
-header a{display:inline-flex;align-items:center;gap:14px;font:500 26px/1 Gelasio,Georgia,serif;color:var(--gold);text-decoration:none}
-header span{display:flex}
-header sup{font-size:11px;line-height:1;margin-left:3px}
-header img{width:auto;height:46px}
-header img.name{width:214px;height:auto;margin:0}
+header a{display:inline-block}
+header img{display:block;width:min(340px,100%);height:auto}
 main{padding-block:26px 60px;overflow-wrap:break-word}
 h1,h2,h3{font-family:Gelasio,Georgia,serif;font-weight:500;line-height:1.15;color:#f6efdf}
 h1{font-size:clamp(32px,5vw,46px)}h2{font-size:28px;margin-top:1.6em}h3{font-size:21px;margin-top:1.6em}
@@ -36,7 +33,7 @@ footer{border-top:1px solid #3c3a50;padding-block:22px 40px;display:flex;flex-wr
 footer a{text-decoration:none;padding:9px 0}footer span{color:#c3bbb0;padding:9px 0}
 @media(max-width:700px){thead{display:none}table,tbody,tr,td{display:block}tr{padding:16px 0;border-bottom:1px solid #3c3a50}td{border:0;padding:4px 0}}
 </style></head><body>
-<header><a href="{{ '/' | relative_url }}"><img src="{{ '/img/lantern_icon.svg' | relative_url }}" alt=""><span><img class="name" src="{{ '/img/logo_small.svg' | relative_url }}" alt="Gravelantern"><sup aria-hidden="true">™</sup></span></a></header>
+<header><a href="{{ '/' | relative_url }}"><img src="{{ '/img/gravelantern_logo.svg' | relative_url }}" width="1093" height="189" alt="Gravelantern"></a></header>
 <main>{{ content }}</main>
 <footer><a href="{{ '/patch-notes/' | relative_url }}">Patch notes</a><a href="{{ '/privacy/' | relative_url }}">Privacy policy</a><span>© 2026 Gravelantern Studio LLC</span></footer>
 </body></html>

@@ -56,16 +56,16 @@ A suggestion doesn't include a picture.
 
 ### Feedback block list
 
-If someone misuses the Feedback box (for example, to send abuse or spam), we can put their sender code on a block list that comes inside the game itself (it holds only sender codes and is not published anywhere). If your code is on it, the reports you send are quietly not delivered. Checking the list happens on your PC and sends nothing. To ask whether you are blocked, or to be taken off the list, write to us.
+If someone misuses the Feedback box (for example, to send abuse or spam), we can put their sender code on a block list that comes inside the game itself (it holds only scrambled forms of sender codes and is not published anywhere). If your code is on it, the reports you send are quietly not delivered. Checking the list happens on your PC and sends nothing. To ask whether you are blocked, or to be taken off the list, write to us.
 
 ### Gameplay statistics (on by default, you can turn them off)
 
-The game sends anonymous gameplay statistics so we can see things like where players get stuck, which bosses are too hard, and which paths people choose. They are:
+The game sends anonymous gameplay statistics so we can see things like where players get stuck, which bosses are too hard, and which skills people choose. They are:
 
 - when your character dies, what killed them, and roughly where (which 100-metre square of the map);
 - when you start a quest, finish each of its steps, and complete it;
 - when you start a boss fight, and whether you won or lost it (with how many tries it took);
-- each Path rank you choose, and your level at the time;
+- each skill rank you choose, and your level at the time;
 - when a play session starts and how long it lasted;
 - basic session information: a random install ID made by the game (not tied to you, your PC or your Steam account), a session ID and count, the game's version, and that it runs on Windows. Like any internet request, the connection itself shows our analytics provider your IP address.
 

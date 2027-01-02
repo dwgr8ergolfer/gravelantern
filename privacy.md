@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Gravelantern: Privacy Policy
 
-**Last updated:** December 8, 2026
+**Last updated:** January 2, 2027
 
 Gravelantern is made by **Gravelantern Studio LLC** ("we", "us"), a Vermont limited liability company. This policy explains, in plain words, what information the game sends us, why, who helps us handle it, and what you can do about it.
 
@@ -31,6 +31,7 @@ If the game crashes, freezes, or hits a serious error, it sends a crash report s
 - your PC's hardware (processor, memory, graphics card) and your version of Windows,
 - whether you were playing alone, hosting, joining, or running a server,
 - a small sample of performance timings (how long certain things took), used to find slow spots,
+- where your character was and which way it faced, the map, how many players were in the world, the quests you were tracking, the in-game day, hour, and weather, and the music that was playing,
 - a random ID created for your copy of the game, so we can tell one PC crashing many times apart from many PCs crashing once. It is not linked to your name, your Steam account, or anything else about you.
 
 A crash report does **not** include your name, your e-mail, your character's name, your files, your game log, or a screenshot. The game does not send your IP address with it, and our crash reporting service is set to throw IP addresses away rather than store them.
@@ -39,12 +40,12 @@ A crash report does **not** include your name, your e-mail, your character's nam
 
 ### Feedback you send (only when you press Send)
 
-The game has a Feedback box (in the main menu and the pause menu) for bug reports and suggestions. Nothing is sent unless you write something and press Send. Because you asked for it to go, a report you send is delivered even if crash reports are turned off.
+The game has a Feedback box (in the pause menu) for bug reports and suggestions. Nothing is sent unless you write something and press Send. Because you asked for it to go, a report you send is delivered even if crash reports are turned off.
 
 A feedback report holds:
 
 - **the words you type.** Please don't put personal details (like your e-mail or real name) in it unless you want us to have them;
-- for a **bug report** sent from the pause menu, **a picture of the game world** taken as the box opens (without the menus). It shows whatever was on your screen in the game, which can include other players' characters;
+- for a **bug report**, or feedback sent as **"Other"**, from the pause menu, **a picture of the game world** taken as the box opens (without the menus). It shows whatever was on your screen in the game, which can include other players' characters;
 - where you were in the game world and which way you were facing, the map, the quests you were tracking and how far along they were, the in-game day, hour, and weather;
 - whether you were playing alone, hosting, or joining, and how many players were in the world;
 - the game's version and build, and the same hardware and Windows details as a crash report.
